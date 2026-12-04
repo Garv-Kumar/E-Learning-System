@@ -23,7 +23,7 @@ const password = document.getElementById("passwordid") as HTMLInputElement
   return (
     <div className="min-h-screen bg-white">
 
-      <header className="border-b p-4 text-blue-700 font-bold">
+      <header className="border-b p-4 border-gray-400 text-blue-700 font-bold">
         E-Learning-Portal
       </header>
 
@@ -63,7 +63,7 @@ const password = document.getElementById("passwordid") as HTMLInputElement
           </button>
 
           <p className="text-center mt-6 text-black">
-            New here? <a href="/register">Create an account</a>
+            New here? <a href="/signup">Create an account</a>
           </p>
 
         </form>
