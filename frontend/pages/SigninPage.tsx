@@ -4,11 +4,12 @@ import { toast } from "react-toastify";
 function SigninPage() {
 
 const navigate = useNavigate()
-const email = document.getElementById("emailid") as HTMLInputElement
-const password = document.getElementById("passwordid") as HTMLInputElement
+
 
     const handleSigninClick = ()=>{
-        if(email.value==""||password.value==""){
+      const email = document.getElementById("emailid") as HTMLInputElement
+      const password = document.getElementById("passwordid") as HTMLInputElement
+        if(email.value==""|| password.value==""){
             toast.error("enter all the feilds")
         }
         else{
@@ -28,7 +29,7 @@ const password = document.getElementById("passwordid") as HTMLInputElement
       </header>
 
       <main className="flex justify-center items-center min-h-[90vh]">
-        <form className="w-80">
+        <div className="w-80">
 
           <h1 className="text-2xl font-bold text-black">
             Welcome back
@@ -43,22 +44,22 @@ const password = document.getElementById("passwordid") as HTMLInputElement
             type="email"
             placeholder="you@example.com"
             className="input input-bordered w-full mb-4"
-            required
+            // required
           />
 
           <label className="block mb-2 text-black">Password</label>
           <input id="passwordid"
             type="password"
             className="input input-bordered w-full"
-            onChange={e=>console.log(e.target.value)}
-            required
+            // onChange={e=>console.log(e.target.value)}
+            // required
           />
 
           <p className="text-right my-4 text-black">
             <a href="/forgot-password">Forgot password?</a>
           </p>
 
-          <button className="btn btn-primary w-full" onClick={handleSigninClick}>
+          <button type="button" className="btn btn-primary w-full" onClick={handleSigninClick}>
             Log in
           </button>
 
@@ -66,7 +67,7 @@ const password = document.getElementById("passwordid") as HTMLInputElement
             New here? <a href="/signup">Create an account</a>
           </p>
 
-        </form>
+        </div>
       </main>
     </div>
   );
